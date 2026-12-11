@@ -1,12 +1,12 @@
 title: Website
 
-tabs: 
-  content: 
+tabs:
+  content:
     label: Content
     icon: folder
-    sections: 
+    fields:
       contentA:
-        type: pages
-        headline: Pages
+        type: pagelist
+        label: Pages
         image: false
   seo: seo/site
