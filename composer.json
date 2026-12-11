@@ -1,6 +1,6 @@
 {
   "name": "quentin-f451/kirby-starterkit",
-  "description": "Starterkit for Kirby 5",
+  "description": "Starterkit for Kirby 6",
   "type": "project",
   "keywords": [
     "kirby",
@@ -17,8 +17,8 @@
   ],
   "require": {
     "php": ">=8.4",
-    "getkirby/cms": "^5.6.2",
-    "tobimori/kirby-seo": "^2.0.1"
+    "getkirby/cms": "^6.0.2",
+    "tobimori/kirby-seo": "^3.0.0@rc"
   },
   "config": {
     "optimize-autoloader": true,

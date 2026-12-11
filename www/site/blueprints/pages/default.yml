@@ -1,2 +1,19 @@
 title: Default Page
-preset: page
+
+columns:
+  main:
+    width: 2/3
+    fields:
+      gap: true
+  sidebar:
+    width: 1/3
+    fields:
+      pages:
+        type: pagelist
+        label: pages
+        status: all
+        layout: list
+      files:
+        type: filelist
+        label: files
+        layout: list

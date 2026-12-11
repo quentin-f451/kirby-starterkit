@@ -1,7 +1,7 @@
 # Kirby Starterkit
 [![Release](https://img.shields.io/github/release/quentin-f451/kirby-starterkit.svg)](https://github.com/quentin-f451/kirby-starterkit/releases)
 
-This repo is my own starterkit for Kirby 4 projects. Featuring [Kirby CMS](https://getkirby.com/) and [SCSS Starterkit](https://github.com/quentin-f451/scss-starterkit).
+This repo is my own starterkit for Kirby 6 projects. Featuring [Kirby CMS](https://getkirby.com/) and [SCSS Starterkit](https://github.com/quentin-f451/scss-starterkit).
 
 ## Requirements
 
