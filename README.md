@@ -7,6 +7,7 @@ This repo is my own starterkit for Kirby 6 projects. Featuring [Kirby CMS](https
 
 + [Node.js](https://nodejs.org/en/) and [npm](https://www.npmjs.com/).
 + [Composer](https://getcomposer.org/doc/00-intro.md)
++ Access to the private [f451/seo](https://github.com/quentin-f451/f451-seo) plugin. Once per machine: `composer config --global --auth github-oauth.github.com "$(gh auth token)"`
 
 ## Installation
 
@@ -28,10 +29,7 @@ rm -rf ./src/scss/.git ./src/scss/.gitignore ./src/scss/README.md
 composer install
 cd www/kirby
 composer update
-cd ..
-cd site/plugins/kirby-seo
-composer install --no-dev --optimize-autoloader
-cd ../../..
+cd ../..
 ```
 
 4. Install dependencies with npm
@@ -52,10 +50,7 @@ rm -rf ./src/scss/.git ./src/scss/.gitignore ./src/scss/README.md
 composer install
 cd www/kirby
 composer update
-cd ..
-cd site/plugins/kirby-seo
-composer install --no-dev --optimize-autoloader
-cd ../../..
+cd ../..
 pnpm install
 ```
 

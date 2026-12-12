@@ -18,8 +18,14 @@
   "require": {
     "php": ">=8.4",
     "getkirby/cms": "^6.0.2",
-    "tobimori/kirby-seo": "^3.0.0@rc"
+    "f451/seo": "^1.0"
   },
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/quentin-f451/f451-seo.git"
+    }
+  ],
   "config": {
     "optimize-autoloader": true,
     "allow-plugins": {

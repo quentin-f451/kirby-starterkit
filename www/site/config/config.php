@@ -4,14 +4,6 @@ return [
   'debug' => true,
   'smartypants' => true,
 
-  'tobimori.seo.canonicalBase' => '',
-  'tobimori.seo.robots.indicator' => false,
-  'tobimori.seo.robots.pageSettings' => false,
-  'tobimori.seo.robots.types' => [],
-  'tobimori.seo.sitemap' => [
-    'excludeTemplates' => []
-  ],
-
   'cache' => [
     'pages' => [
       'active' => false
